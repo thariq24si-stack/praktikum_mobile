@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:allowBackup="true"
@@ -14,13 +14,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AntoKeberApps">
 
-        <!-- PERTEMUAN 6 -->
+        <!-- LAUNCHER UTAMA -->
         <activity
-            android:name=".pertemuan_5.FifthActivity"
-            android:exported="true" />
-        <!--  PERTEMUAN 5 -->
-        <activity
-            android:name=".AuthActivity"
+            android:name=".SplashScreenActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -28,22 +24,29 @@
             </intent-filter>
         </activity>
 
-        <!-- WebView Activity -->
+        <activity
+            android:name=".AuthActivity"
+            android:exported="false" />
+
+        <!-- PERTEMUAN 5 -->
+        <activity
+            android:name=".pertemuan_5.FifthActivity"
+            android:exported="false" />
         <activity
             android:name=".pertemuan_5.WebViewActivity"
             android:exported="false" />
 
-        <!-- Pertemuan 4 -->
+        <!-- PERTEMUAN 4 -->
         <activity android:name=".pertemuan_4.Custom_2Activity" android:exported="false" />
         <activity android:name=".pertemuan_4.Custom_1Activity" android:exported="false" />
         <activity android:name=".pertemuan_4.BRuangActivity" android:exported="false" />
         <activity android:name=".pertemuan_4.DashboardActivity" android:exported="false" />
 
-        <!-- Pertemuan 3 -->
+        <!-- PERTEMUAN 3 -->
         <activity android:name=".pertemuan_3.ThirdResultActivity" android:exported="false" />
         <activity android:name=".pertemuan_3.ThrdActivity" android:exported="false" />
 
-        <!-- Main -->
+        <!-- MAIN -->
         <activity android:name=".MainActivity" android:exported="false" />
 
     </application>
