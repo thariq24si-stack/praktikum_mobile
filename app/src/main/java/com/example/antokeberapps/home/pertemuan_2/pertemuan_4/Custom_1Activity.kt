@@ -1,17 +1,17 @@
-package com.example.antokeberapps.pertemuan_4
+package com.example.antokeberapps.home.pertemuan_2.pertemuan_4
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.example.antokeberapps.databinding.Custom2Binding
+import com.example.antokeberapps.databinding.Custom1Binding
 
-class Custom_2Activity : AppCompatActivity() {
+class Custom_1Activity : AppCompatActivity() {
 
-    private lateinit var binding: Custom2Binding
+    private lateinit var binding: Custom1Binding
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        binding = Custom2Binding.inflate(layoutInflater)
+        binding = Custom1Binding.inflate(layoutInflater)
         setContentView(binding.root)
 
         val judul = intent.getStringExtra("EXTRA_JUDUL")

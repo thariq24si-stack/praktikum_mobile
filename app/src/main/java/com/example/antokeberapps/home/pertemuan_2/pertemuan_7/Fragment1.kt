@@ -1,4 +1,4 @@
-package com.example.antokeberapps.pertemuan_7
+package com.example.antokeberapps.home.pertemuan_2.pertemuan_7
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -14,19 +14,18 @@ private const val ARG_PARAM2 = "param2"
 
 /**
  * A simple [Fragment] subclass.
- * Use the [Fragment2.newInstance] factory method to
+ * Use the [Fragment1.newInstance] factory method to
  * create an instance of this fragment.
  */
-class Fragment2 : Fragment() {
+class Fragment1 : Fragment() {
     // TODO: Rename and change types of parameters
-
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View? {
         // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_2, container, false)
+        return inflater.inflate(R.layout.fragment_1, container, false)
     }
 
 }

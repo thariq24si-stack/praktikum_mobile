@@ -1,4 +1,4 @@
-package com.example.antokeberapps.pertemuan_2
+package com.example.antokeberapps.home.pertemuan_2
 
 fun main(){
     println("Hai rekan-rekan...")

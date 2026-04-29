@@ -1,4 +1,4 @@
-package com.example.antokeberapps.pertemuan_2
+package com.example.antokeberapps.home.pertemuan_2
 
 import android.os.Bundle
 import android.util.Log

@@ -1,11 +1,13 @@
-package com.example.antokeberapps.pertemuan_4
+package com.example.antokeberapps.home.pertemuan_2.pertemuan_4
 
 import android.content.Intent
 import android.os.Bundle
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import com.example.antokeberapps.R
 import com.example.antokeberapps.databinding.DashboardBinding
-import com.example.antokeberapps.pertemuan_3.ThirdResultActivity
+import com.example.antokeberapps.home.pertemuan_2.pertemuan_3.ThirdResultActivity
+import com.google.android.material.snackbar.Snackbar
 
 class DashboardActivity : AppCompatActivity() {
 
@@ -17,7 +19,7 @@ class DashboardActivity : AppCompatActivity() {
         binding = DashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
         binding.btnLogout.setOnClickListener {
-            val builder = androidx.appcompat.app.AlertDialog.Builder(this)
+            val builder = AlertDialog.Builder(this)
             builder.setTitle("Konfirmasi Logout")
             builder.setMessage("Apakah Anda yakin ingin keluar?")
 
@@ -29,10 +31,10 @@ class DashboardActivity : AppCompatActivity() {
 
             builder.setNegativeButton("Tidak") { dialog, _ ->
                 dialog.dismiss()
-                com.google.android.material.snackbar.Snackbar.make(
+                Snackbar.make(
                     binding.root,
                     "Logout dibatalkan",
-                    com.google.android.material.snackbar.Snackbar.LENGTH_SHORT
+                    Snackbar.LENGTH_SHORT
                 ).show()
             }
 

@@ -2,19 +2,17 @@ package com.example.antokeberapps
 
 import android.content.Intent
 import android.os.Bundle
-import android.util.Log
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.antokeberapps.databinding.ActivityMainBinding
-import com.example.antokeberapps.databinding.ActivityThirdBinding
-import com.example.antokeberapps.pertemuan_3.ThirdResultActivity
-import com.example.antokeberapps.pertemuan_4.FourthActivity
-import com.example.antokeberapps.pertemuan_7.SeventhActivity
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.example.antokeberapps.home.pertemuan_2.SecondActivity
+import com.example.antokeberapps.home.pertemuan_2.pertemuan_3.ThrdActivity
+import com.example.antokeberapps.home.pertemuan_2.pertemuan_4.FourthActivity
+import com.example.antokeberapps.home.pertemuan_2.pertemuan_5.FifthActivity
+import com.example.antokeberapps.home.pertemuan_2.pertemuan_7.SeventhActivity
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
@@ -53,6 +51,26 @@ class MainActivity : AppCompatActivity() {
 
         binding.buttonseventh.setOnClickListener {
             val intent = Intent(this, SeventhActivity::class.java)
+            startActivity(intent)
+
+        }
+        binding.btn2.setOnClickListener {
+            val intent = Intent(this, SecondActivity::class.java)
+            startActivity(intent)
+
+        }
+        binding.btn3.setOnClickListener {
+            val intent = Intent(this, ThrdActivity::class.java)
+            startActivity(intent)
+
+        }
+        binding.btn4.setOnClickListener {
+            val intent = Intent(this, FourthActivity::class.java)
+            startActivity(intent)
+
+        }
+        binding.btn5.setOnClickListener {
+            val intent = Intent(this, FifthActivity::class.java)
             startActivity(intent)
 
         }
