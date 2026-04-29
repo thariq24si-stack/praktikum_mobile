@@ -13,6 +13,7 @@ import com.example.antokeberapps.databinding.ActivityMainBinding
 import com.example.antokeberapps.databinding.ActivityThirdBinding
 import com.example.antokeberapps.pertemuan_3.ThirdResultActivity
 import com.example.antokeberapps.pertemuan_4.FourthActivity
+import com.example.antokeberapps.pertemuan_7.SeventhActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class MainActivity : AppCompatActivity() {
@@ -50,6 +51,11 @@ class MainActivity : AppCompatActivity() {
                 .show()
         }
 
+        binding.buttonseventh.setOnClickListener {
+            val intent = Intent(this, SeventhActivity::class.java)
+            startActivity(intent)
+
+        }
 //        binding.buttonlogout.setOnClickListener{
 //            val intent = Intent(this, FourthActivity::class.java)
 //            intent.putExtra("nama", "Politeknik Caltex Riau")
