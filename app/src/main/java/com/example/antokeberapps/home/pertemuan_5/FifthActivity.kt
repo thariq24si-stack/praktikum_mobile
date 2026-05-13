@@ -1,4 +1,4 @@
-package com.example.antokeberapps.home.pertemuan_2.pertemuan_5
+package com.example.antokeberapps.home.pertemuan_5
 import android.content.Intent
 import android.os.Bundle
 import android.view.Menu
@@ -7,6 +7,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.example.antokeberapps.databinding.ActivityFifthBinding
 import com.example.antokeberapps.R
+import com.example.antokeberapps.home.pertemuan_5.WebViewActivity
 
 class FifthActivity : AppCompatActivity() {
 

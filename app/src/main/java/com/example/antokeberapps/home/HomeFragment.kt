@@ -1,4 +1,4 @@
-package com.example.donapps.home
+package com.example.antokeberapps.home
 
 import android.content.Context
 import android.content.Intent
@@ -12,10 +12,10 @@ import androidx.fragment.app.Fragment
 import com.example.antokeberapps.AuthActivity
 import com.example.antokeberapps.databinding.FragmentHomeBinding
 import com.example.antokeberapps.home.pertemuan_2.SecondActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_3.ThrdActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_4.FourthActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_5.FifthActivity
 import com.example.antokeberapps.home.pertemuan_2.pertemuan_7.SeventhActivity
+import com.example.antokeberapps.home.pertemuan_3.ThrdActivity
+import com.example.antokeberapps.home.pertemuan_4.FourthActivity
+import com.example.antokeberapps.home.pertemuan_5.FifthActivity
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 

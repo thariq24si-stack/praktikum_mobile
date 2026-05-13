@@ -1,10 +1,10 @@
-package com.example.antokeberapps.home.pertemuan_2.pertemuan_3
+package com.example.antokeberapps.home.pertemuan_3
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.antokeberapps.databinding.ActivityThirdResultBinding
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_4.DashboardActivity
+import com.example.antokeberapps.home.pertemuan_4.DashboardActivity
 
 import kotlin.jvm.java
 

@@ -1,4 +1,4 @@
-package com.example.antokeberapps.home.pertemuan_2.pertemuan_4
+package com.example.antokeberapps.home.pertemuan_4
 
 import android.content.Intent
 import android.os.Bundle
@@ -6,7 +6,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import com.example.antokeberapps.R
 import com.example.antokeberapps.databinding.DashboardBinding
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_3.ThirdResultActivity
+import com.example.antokeberapps.home.pertemuan_3.ThirdResultActivity
 import com.google.android.material.snackbar.Snackbar
 
 class DashboardActivity : AppCompatActivity() {

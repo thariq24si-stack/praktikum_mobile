@@ -9,10 +9,10 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.antokeberapps.databinding.ActivityMainBinding
 import com.example.antokeberapps.home.pertemuan_2.SecondActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_3.ThrdActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_4.FourthActivity
-import com.example.antokeberapps.home.pertemuan_2.pertemuan_5.FifthActivity
 import com.example.antokeberapps.home.pertemuan_2.pertemuan_7.SeventhActivity
+import com.example.antokeberapps.home.pertemuan_3.ThrdActivity
+import com.example.antokeberapps.home.pertemuan_4.FourthActivity
+import com.example.antokeberapps.home.pertemuan_5.FifthActivity
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding

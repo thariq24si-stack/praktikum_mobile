@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
-
     <!-- Permission -->
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -14,52 +13,45 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.AntoKeberApps">
-
+        <activity
+            android:name=".home.pertemuan_9.NinthActivity"
+            android:exported="false" />
+        <activity
+            android:name=".home.pertemuan_3.ThirdResultActivity"
+            android:exported="false" />
         <activity
             android:name=".BaseActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-        </activity>
-
-        <!-- Activity lain -->
-        <activity android:name=".AuthActivity" android:exported="false" />
-
+        </activity> <!-- Activity lain -->
         <activity
-            android:name=".home.pertemuan_2.pertemuan_7.SeventhActivity"
+            android:name=".AuthActivity"
             android:exported="false" />
-
         <activity
-            android:name=".home.pertemuan_2.pertemuan_5.WebViewActivity"
+            android:name=".home.pertemuan_4.DashboardActivity"
             android:exported="false" />
-
         <activity
-            android:name=".home.pertemuan_2.pertemuan_5.FifthActivity"
+            android:name=".home.pertemuan_5.WebViewActivity"
             android:exported="false" />
-
         <activity
-            android:name=".home.pertemuan_2.pertemuan_4.FourthActivity"
+            android:name=".home.pertemuan_5.FifthActivity"
             android:exported="false" />
-
         <activity
-            android:name=".home.pertemuan_2.pertemuan_3.ThirdResultActivity"
+            android:name=".home.pertemuan_4.FourthActivity"
             android:exported="false" />
-
         <activity
-            android:name=".home.pertemuan_2.pertemuan_3.ThrdActivity"
+            android:name=".home.pertemuan_3.ThrdActivity"
             android:exported="false" />
-
         <activity
             android:name=".home.pertemuan_2.SecondActivity"
-            android:exported="false" />
-
-        <!-- Optional Splash (tidak jadi launcher) -->
+            android:exported="false" /> <!-- Optional Splash (tidak jadi launcher) -->
         <activity
             android:name=".SplashScreenActivity"
             android:exported="false" />
-
     </application>
 
 </manifest>
