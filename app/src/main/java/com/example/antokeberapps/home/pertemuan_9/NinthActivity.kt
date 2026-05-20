@@ -33,11 +33,10 @@ class NinthActivity : AppCompatActivity() {
             setDisplayHomeAsUpEnabled(true)
         }
         binding.chipGroupFilter.setOnCheckedStateChangeListener { group, checkedIds ->
-            val selectedChipId = checkedIds.firstOrNull() // Ambil ID chip yang dipilih
+            val selectedChipId = checkedIds.firstOrNull()
             if (selectedChipId != null) {
                 val chip = group.findViewById<Chip>(selectedChipId)
                 Toast.makeText(this, "Filter: ${chip.text}", Toast.LENGTH_SHORT).show()
-                // Lakukan logika filter di sini
             }
         }
     }

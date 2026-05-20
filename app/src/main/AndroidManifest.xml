@@ -14,6 +14,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AntoKeberApps">
         <activity
+            android:name=".home.pertemuan_10.ProductModel"
+            android:exported="false" />
+        <activity
+            android:name=".home.pertemuan_10.TenthTabsAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".home.pertemuan_10.TenthActivity"
+            android:exported="false" />
+        <activity
             android:name=".home.pertemuan_9.NinthActivity"
             android:exported="false" />
         <activity
