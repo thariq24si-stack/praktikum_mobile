@@ -12,6 +12,7 @@ import androidx.fragment.app.Fragment
 import com.example.antokeberapps.AuthActivity
 import com.example.antokeberapps.databinding.FragmentHomeBinding
 import com.example.antokeberapps.home.pertemuan_10.TenthActivity
+import com.example.antokeberapps.home.pertemuan_13.ThirteenthActivity
 import com.example.antokeberapps.home.pertemuan_2.SecondActivity
 import com.example.antokeberapps.home.pertemuan_2.pertemuan_7.SeventhActivity
 import com.example.antokeberapps.home.pertemuan_3.ThrdActivity
@@ -19,7 +20,6 @@ import com.example.antokeberapps.home.pertemuan_4.FourthActivity
 import com.example.antokeberapps.home.pertemuan_5.FifthActivity
 import com.example.antokeberapps.home.pertemuan_9.NinthActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-
 class HomeFragment : Fragment() {
 
     private var _binding: FragmentHomeBinding? = null
@@ -88,6 +88,13 @@ class HomeFragment : Fragment() {
         binding.btn10.setOnClickListener {
             startActivity(
                 Intent(requireContext(), TenthActivity::class.java)
+            )
+        }
+
+        // Pertemuan 13
+        binding.btn13.setOnClickListener {
+            startActivity(
+                Intent(requireContext(), ThirteenthActivity::class.java)
             )
         }
 
