@@ -3,6 +3,7 @@ package com.example.antokeberapps.home.pertemuan_13
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.antokeberapps.databinding.ActivityThirteenthBinding
+import com.example.donapps.home.pertemuan_13.ThirteenthTabsAdapter
 import com.google.android.material.tabs.TabLayoutMediator
 
 class ThirteenthActivity : AppCompatActivity() {

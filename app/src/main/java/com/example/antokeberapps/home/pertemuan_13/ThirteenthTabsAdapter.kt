@@ -3,6 +3,9 @@ package com.example.donapps.home.pertemuan_13
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import androidx.viewpager2.adapter.FragmentStateAdapter
+import com.example.antokeberapps.home.pertemuan_13.TabCaptureFragment
+import com.example.antokeberapps.home.pertemuan_13.TabQrcodeFragment
+import com.example.antokeberapps.home.pertemuan_13.TabScanFragment
 
 class ThirteenthTabsAdapter(activity: FragmentActivity) : FragmentStateAdapter(activity) {
 
